@@ -84,6 +84,7 @@ Embed interactive demos directly in your slides.
 
 ## Live Demo: WebSocket Chat
 
+<div>
 <div class="demo-panel demo-chat">
     <div class="chat-messages"></div>
     <div class="chat-input-row">
@@ -91,8 +92,10 @@ Embed interactive demos directly in your slides.
         <button class="chat-send">Send</button>
     </div>
 </div>
+<p>This chat panel connects to the WebSocket endpoint at /ws/chat. Edit ChatWebSocket.java to change the behavior.</p>
+</div>
 
-Note: This chat panel connects to the WebSocket endpoint at /ws/chat. Edit ChatWebSocket.java to change the behavior.
+Note: Speaker notes for the WebSocket demo slide.
 
 
 
